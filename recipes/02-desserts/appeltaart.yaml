@@ -8,7 +8,7 @@ ingredients:
     name: flour
   - amount: "200 g"
     name: butter
-  - amount: "150 g"
+  - amount: "160 g"
     name: sugar
   - amount: "1"
     name: egg
@@ -16,14 +16,18 @@ ingredients:
     name: apples (Goudreinette, Jonagold or Granny Smith)
   - amount: "1 tsp"
     name: ground cinnamon
+  - amount: "2 tbsp"
+    name: sugar (for filling)
   - amount: "1 tsp"
     name: salt
+  - amount: "10 g"
+    name: bakingpowder
 
 
 instructions:
   - title: Crust Preparation
     steps:
-      - Mix flour, butter, sugar, egg, and salt in a bowl.
+      - Mix flour, butter, sugar, egg, bakingpowder and salt in a bowl.
       - Knead until dough forms.
       - Divide dough in 3 parts, one for the bottom, one for the sides and one for the top.
       - Cool the dough in the refrigerator to make it less sticky and easier to work with.
