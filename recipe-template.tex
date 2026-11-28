@@ -1,0 +1,31 @@
+% Shared layout for recipe data generated from the recipes folder.
+
+\chapter{\RecipeTitle}
+
+\begin{description}
+  \item[Prep time:] \RecipePrepTime
+  \item[Cook time:] \RecipeCookTime
+  \item[Servings:] \RecipeServings
+\end{description}
+
+\noindent
+\begin{minipage}[t]{0.55\textwidth}
+  \vspace{0pt}
+  \section{Instructions}
+  \RecipeInstructionSections
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.4\textwidth}
+  \vspace{0pt}
+  \section{Ingredients}
+    \vspace{0pt}
+    \begin{tabular}{@{}>{\raggedleft\arraybackslash}p{0.35\linewidth}p{\dimexpr0.65\linewidth-2\tabcolsep\relax}@{}}
+      \textbf{Amount} & \textbf{Ingredient} \\
+      \hline
+      \RecipeIngredientRows
+    \end{tabular}
+\end{minipage}
+
+\vspace{20pt}
+\section*{Notes}
+\RecipeNotes

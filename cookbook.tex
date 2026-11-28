@@ -1,0 +1,60 @@
+\documentclass[12pt,oneside,a4paper]{book}
+
+\usepackage[a4paper,top=1.5cm,bottom=1.5cm,left=2cm,right=2cm]{geometry}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\setlist{topsep=0pt,itemsep=2pt,parsep=0pt}
+\titleformat{\chapter}[block]{\normalfont\huge\bfseries}{}{0pt}{}
+\titlespacing*{\chapter}{0pt}{0pt}{20pt}
+\titleformat{\section}[block]{\normalfont\Large\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{5pt}
+\titleformat{\subsection}[block]{\normalfont\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{0pt}{5pt}
+
+\setcounter{secnumdepth}{-1}
+\setcounter{tocdepth}{0}
+\makeatletter
+\renewcommand*{\l@chapter}[2]{%
+  \ifnum\c@tocdepth>\m@ne
+    \addpenalty{-\@highpenalty}%
+    \vskip 0.5em \@plus\p@
+    \setlength\@tempdima{1.5em}%
+    \begingroup
+      \parindent\z@ \rightskip\@pnumwidth
+      \parfillskip-\@pnumwidth
+      \leavevmode \bfseries
+      \leftskip 1em
+      \advance\leftskip\@tempdima
+      \hskip-\@tempdima
+      #1\nobreak\hfil
+      \nobreak\hb@xt@\@pnumwidth{\hss #2\kern-\p@\kern\p@}\par
+      \penalty\@highpenalty
+    \endgroup
+  \fi}
+\makeatother
+
+\begin{document}
+
+\begin{titlepage}
+  \centering
+  \vspace*{\fill}
+  {\Huge\bfseries The Cookbook\par}
+  \vspace{1.5cm}
+  {\Large A collection of favorite recipes\par}
+  \vspace{2cm}
+  \rule{0.6\textwidth}{0.6pt}\par
+  \vspace{1.5cm}
+  {\large Iryna \& Roel\par}
+  \vspace{0.5cm}
+  {\large \today\par}
+  \vspace*{\fill}
+\end{titlepage}
+
+\frontmatter
+\tableofcontents
+
+\mainmatter
+\input{recipe-data.tex}
+
+\end{document}
